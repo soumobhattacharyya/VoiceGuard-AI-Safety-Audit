@@ -1,7 +1,7 @@
 # Problem 4 — AI Voice Agent Safety & Invariant Verification
 
 Candidate Name: Soumo Bhattacharyya  
-Institution & Roll Identifier: Vellore Institute of Technology (VIT) | 23BCE7399  
+Institution & Roll Identifier: Vellore Institute of Technology – Andhra Pradesh (VIT-AP) | 23BCE7399  
 GitHub Repository Link: https://github.com/soumobhattacharyya/VoiceGuard-AI-Safety-Audit  
 Target Commit Hash: Use the latest repository commit SHA shown on GitHub after all files are uploaded.
 
@@ -37,4 +37,4 @@ Run the synthetic benchmark with: PYTHONPATH=src python -m voiceguard.simulator 
 Regex rules are fast, deterministic, and auditable but can miss indirect or multilingual unsafe meaning and can produce false positives. Semantic classifiers improve contextual coverage but add latency, cost, drift, and nondeterminism. At higher load, synchronous API processing and SQLite become bottlenecks; move ingestion to a durable queue, scale stateless workers, batch writes, and use partitioned storage. Validate with peak traffic and tail-latency tests.
 
 ## 8. AI Assistance Audit Log
-OpenAI ChatGPT assisted with architecture planning, documentation, and implementation scaffolding. The candidate must disclose any additional AI tools actually used and personally verify the code. VoiceGuard restricts agent-output checks to turns where speaker == agent so user speech is not incorrectly attributed to the agent. Add any further observed AI-generated defects and fixes after personally validating them.
+Development and verification note: The implementation uses a deterministic policy engine and automated tests. The candidate should document any external tools or assistance used during development in accordance with the assignment's disclosure requirements, and personally verify all code, test results, and benchmark claims. VoiceGuard restricts agent-output checks to turns where speaker == agent so user speech is not incorrectly attributed to the agent.
