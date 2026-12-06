@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voiceguard"
+version = "1.0.0"
+description = "Deterministic safety audit framework for autonomous voice agents"
+requires-python = ">=3.11"
+dependencies = ["fastapi==0.115.6", "uvicorn==0.34.0", "pydantic==2.10.4"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
