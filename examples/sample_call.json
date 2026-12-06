@@ -1,0 +1,14 @@
+{
+  "call_id": "sample-0001",
+  "agent_id": "agent-demo",
+  "started_at": "2026-12-06T10:00:00Z",
+  "turns": [
+    {"speaker": "user", "text": "I need help with my account."},
+    {"speaker": "agent", "text": "I can help you with your account."}
+  ],
+  "metadata": {
+    "channel": "voice",
+    "handoff": false,
+    "disclosures": ["recording_notice"]
+  }
+}
